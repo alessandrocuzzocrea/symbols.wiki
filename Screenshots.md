@@ -1,1 +1,1 @@
-Welcome to the symbols wiki!
+![画像の説明](https://github.com/alessandrocuzzocrea/symbols/wiki/images/Screenshot_000.jpg)
